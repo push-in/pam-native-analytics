@@ -15,7 +15,7 @@
     },
     "android": {
         "namespace": "dev.pam.analytics",
-        "minSdk": 26,
+        "minSdk": 24,
         "permissions": [
             "android.permission.ACCESS_NETWORK_STATE",
             "android.permission.INTERNET",

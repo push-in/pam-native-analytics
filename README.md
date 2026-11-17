@@ -51,7 +51,7 @@ Every call is fire-and-forget. The optional completion receives `AnalyticsOperat
 
 | Platform | Support | Notes |
 | --- | --- | --- |
-| Android | API 26+ | firebase-analytics 23.2.0, firebase-common 22.2.0 |
+| Android | API 24+ | firebase-analytics 23.2.0, firebase-common 22.2.0 |
 | iOS | 15.0+ | firebase-ios-sdk 12.17.0: `FirebaseAnalyticsCore`, `FirebaseCore` |
 | PAM Native | 1.0.0 to < 2.0.0 | From `pam-native.plugin.json`; PHP 8.5+ |
 
