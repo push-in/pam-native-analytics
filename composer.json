@@ -1,6 +1,10 @@
 {
     "name": "pushinbr/pam-native-analytics",
     "description": "Privacy-safe product analytics (Firebase Analytics without advertising identifiers) for PAM Native.",
+    "homepage": "https://pamphp.com/native/plugin-catalog/",
+    "support": {
+        "docs": "https://pamphp.com/native/plugin-catalog/"
+    },
     "type": "pam-native-plugin",
     "keywords": [
         "pam-native",
