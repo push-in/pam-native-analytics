@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.2 - 2026-12-14
 
 - Android: the plugin requires `androidx.datastore:datastore-preferences` 1.2.1 (and so the whole
   DataStore group). `firebase-common` 22.2.0 brings 1.1.7, whose
