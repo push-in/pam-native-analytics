@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Documentation
+
+- README: the PAM Native row of the requirements table says 1.53.1 to < 2.0.0, the range of
+  `pam-native.plugin.json`. It said 1.0.0 to < 2.0.0, so a project on an older core read that the
+  plugin was compatible and Composer and `pam` refused it (push-in/pam-team#147).
+
 ## 0.1.2 - 2026-12-14
 
 - Android: the plugin requires `androidx.datastore:datastore-preferences` 1.2.1 (and so the whole
